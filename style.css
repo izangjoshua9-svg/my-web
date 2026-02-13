@@ -1,0 +1,141 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color:  hsl(148, 38%, 91%);
+}
+
+.container {
+    height: 540px;
+    width: 530px;
+    background-color:  hsl(0, 0%, 100%);
+    align-items: center;
+    margin: 10px;
+    padding: 10px;
+}
+
+h2 {
+    position: relative;
+    top: 5px;
+    left: 20px;
+    font-size: 30px;
+}
+
+.name {
+    display: flex;
+    flex-direction: row;
+    height: 50px;
+}
+#fname {
+    height: 30px;
+    position: relative;
+    top: 20px;
+    right: 14%;
+    border-radius: 10px;
+    width: 150px;
+}
+
+#email {
+    width: 90%;
+    height: 30px;
+    position: relative;
+    left: 10px;
+    bottom: 30px;
+    border-radius: 5px;
+    padding: 17px;
+} 
+
+section {
+    position: relative;
+    left: 20px;
+    bottom: 20px;
+}
+
+.Query {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin: 20px;
+    position: relative;
+    bottom: 30px;
+}
+.query {
+    position: relative;
+    bottom: 20px;
+}
+
+.gsup {
+    height: 30px;
+    border: 1px solid black;
+    width: 40%;
+    position: relative;
+    right: 90px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.supreq {
+    height: 30px;
+    border: 1px solid black;
+    width: 40%;
+    position: relative;
+    right: 70px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-radius: 10px;
+}
+
+#mess {
+    height: 80px;
+    width: 90%;
+    position: relative;
+    left: 15PX;
+    bottom: 30px;
+    border-radius: 10px;
+}
+
+span{
+    position: relative;
+    left: 20px;
+    bottom: 40px;
+}
+
+.checkbox {
+    position: relative;
+    left: 15px;
+    bottom: 50px;
+}
+
+button {
+    width: 90%;
+    position: relative;
+    left: 20px;
+    bottom: 100px;
+    cursor: pointer;
+    background-color:  hsl(169, 82%, 27%);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+button:hover {
+    background-color: aqua;
+    color: white;
+}
+
+p {
+    position: relative;
+    left: 30px;
+    bottom: 35px;
+}
